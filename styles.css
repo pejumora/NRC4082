@@ -1,0 +1,172 @@
+/*MENUS*/
+.topheader {
+  position: fixed;
+  background-color: white;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.Menu-Horizontal {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+}
+
+.Menu-Horizontal li a {
+  display: block;
+  text-decoration: none;
+}
+.Menu-Horizontal li a:hover {
+  color: red;
+}
+.Menu-Vertical {
+  padding: 0;
+  position: absolute;
+  display: none;
+  list-style: none;
+  width: 180px;
+  background-color: gainsboro;
+}
+
+.Menu-Horizontal li:hover .Menu-Vertical {
+  display: block;
+}
+
+.Menu-Vertical li a {
+  padding: 15px 15px 15px 20px;
+}
+/* SECCION PRODUCTOS*/
+.seccion-productos {
+  padding: 60px 20px;
+  background-color: white;
+}
+.div-gral-prod {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+.div-prod-texto {
+  flex: 1;
+}
+.div-prod-texto h2 {
+  color: blue;
+  margin-bottom: 15px;
+}
+.div-prod-texto p {
+  color: black;
+  line-height: 1.5;
+  text-align: justify;
+}
+.div-prod-img {
+  flex: 1;
+}
+.div-prod-img img {
+  width: 100%;
+  max-width: 500px;
+}
+/* SECCION BANCA*/
+.seccion-banca {
+  padding: 60px 20px;
+  background-color: white;
+}
+.div-gral-bca {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+.div-bca-texto {
+  flex: 1;
+}
+
+.div-bca-texto H2 {
+  color: blue;
+}
+
+.div-bca-texto p {
+  color: black;
+  line-height: 1.6;
+  text-align: justify;
+}
+.div-bca-video {
+  flex: 1;
+}
+
+.div-bca-video iframe {
+  width: 100%;
+  max-width: 500px;
+}
+/*FORMULARIO*/
+.seccion-formulario {
+  background-color: #f5ec72;
+  padding: 40px;
+  border: 3px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+.div-cont-formulario {
+  background-color: #b2daf1;
+  padding: 30px;
+  border: 2px solid #0417f0;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 500px;
+}
+.campo {
+  border: 1px;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  background-color: #ebf0a8;
+}
+.formulario label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #3004f1;
+}
+/*inputs y select*/
+.formulario input[type="text"],
+.formulario select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #3004f1;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+.lista-checkbox,
+.lista-radio {
+  list-style: none;
+  padding: 10px;
+  margin: 0;
+  border: 1px;
+  background-color: #b2daf1;
+  border-radius: 5px;
+}
+.lista-checkbox input,
+.lista-radio input {
+  margin-right: 10px;
+}
+
+button {
+  background-color: #f5ec72;
+  color: #1606f3;
+  border: 1px solid #1606f3;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.div-cont-formulario h2 {
+  text-align: center;
+  color: #0417f0;
+}
